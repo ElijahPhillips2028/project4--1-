@@ -4,7 +4,7 @@ template <typename T>
 List<T>::List()
 {
   //TODO
-    headPtr = nullptr;
+  headPtr = nullptr;
   size = 0;
 }
 
@@ -50,15 +50,9 @@ void List<T>::swap(List<T>& x)
    //swap the head and x
   std::swap(headPtr, x.headPtr);
   //swap the size and the x
-  std::swap(size, x.size);}
-
-template <typename T>
-bool List<T>::isEmpty() const noexcept
-{
-  //size is zero
-  return size == 0;
-
+  std::swap(size, x.size);
 }
+
 
 template <typename T>
 bool List<T>::isEmpty() const noexcept

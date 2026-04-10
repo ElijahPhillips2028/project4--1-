@@ -66,7 +66,7 @@ include CMakeFiles/submission.dir/compiler_depend.make
 include CMakeFiles/submission.dir/progress.make
 
 CMakeFiles/submission:
-	cd /d C:\Users\elilp\DOWNLO~1\PROJEC~3\project4 && "C:\Program Files\CMake\bin\cmake.exe" -E tar cfv "C:/Users/elilp/Downloads/project4 (1)/build/p4_pathfinder.zip" --format=zip List.hpp List.tpp Queue.hpp Queue.tpp test_Queue.cpp pathfinder.cpp
+	cd /d C:\Users\elilp\DOWNLO~1\PROJEC~3\project4 && "C:\Program Files\CMake\bin\cmake.exe" -E tar cfv "C:/Users/elilp/Downloads/project4 (1)/build/p4_pathfinder.zip" --format=zip List.hpp List.tpp Queue.hpp Queue.tpp Node.tpp Node.hpp test_Queue.cpp pathfinder.cpp
 
 submission: CMakeFiles/submission
 submission: CMakeFiles/submission.dir/build.make

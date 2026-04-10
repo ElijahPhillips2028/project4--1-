@@ -82,7 +82,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "pathfinder::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-pathfinder-Debug-2b5cd0d87137bd5b2d69.json",
+					"jsonFile" : "target-pathfinder-Debug-0cfb3dfb477ac332810b.json",
 					"name" : "pathfinder",
 					"projectIndex" : 0
 				},
@@ -103,7 +103,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "test-queue::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-test-queue-Debug-b4239478e317c92f9e6d.json",
+					"jsonFile" : "target-test-queue-Debug-63901b836dda37989ca9.json",
 					"name" : "test-queue",
 					"projectIndex" : 0
 				}

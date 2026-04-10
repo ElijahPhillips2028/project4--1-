@@ -4,23 +4,21 @@ template <typename T, typename L>
 void Queue<T,L>::enqueue(const T& item)
 {
   // TODO
-  internal_list.insert(internal_list.getLength() + 1, item);
+internal_list.insert(internal_list.getLength(), item);
 }
 
 template <typename T, typename L>
 void Queue<T,L>::dequeue()
 {
   // TODO
-  if (!isEmpty()) {
-    internal_list.remove(1);
-  }
+internal_list.remove(0);
 }
 
 template <typename T, typename L>
 T Queue<T,L>::peekFront() const
 {
   // TODO
-return internal_list.getEntry(1);
+return internal_list.getEntry(0);
 }
 
 template <typename T, typename L>

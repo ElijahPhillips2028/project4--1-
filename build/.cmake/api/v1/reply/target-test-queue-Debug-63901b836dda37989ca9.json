@@ -69,7 +69,7 @@
 			},
 			"sourceIndexes" : 
 			[
-				7
+				9
 			]
 		}
 	],
@@ -110,7 +110,8 @@
 				1,
 				2,
 				3,
-				5
+				5,
+				8
 			]
 		},
 		{
@@ -118,14 +119,15 @@
 			"sourceIndexes" : 
 			[
 				4,
-				6
+				6,
+				7
 			]
 		},
 		{
 			"name" : "Source Files",
 			"sourceIndexes" : 
 			[
-				7
+				9
 			]
 		}
 	],
@@ -165,6 +167,16 @@
 			"backtrace" : 1,
 			"path" : "Queue.tpp",
 			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Node.tpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Node.hpp",
+			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 1,
