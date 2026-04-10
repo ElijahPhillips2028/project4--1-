@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\test-queue.dir/objects.a
+C:\msys64\mingw64\bin\ar.exe qc CMakeFiles\test-queue.dir/objects.a @CMakeFiles\test-queue.dir\objects1
+C:\msys64\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\test-queue.dir/objects.a -Wl,--no-whole-archive -o test-queue.exe -Wl,--out-implib,libtest-queue.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\test-queue.dir\linkLibs.rsp

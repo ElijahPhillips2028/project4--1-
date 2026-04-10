@@ -1,0 +1,12 @@
+C:/Users/elilp/Downloads/project4 (1)/build/CMakeFiles/compare.dir
+C:/Users/elilp/Downloads/project4 (1)/build/CMakeFiles/test-queue.dir
+C:/Users/elilp/Downloads/project4 (1)/build/CMakeFiles/pathfinder.dir
+C:/Users/elilp/Downloads/project4 (1)/build/CMakeFiles/submission.dir
+C:/Users/elilp/Downloads/project4 (1)/build/CMakeFiles/test.dir
+C:/Users/elilp/Downloads/project4 (1)/build/CMakeFiles/edit_cache.dir
+C:/Users/elilp/Downloads/project4 (1)/build/CMakeFiles/rebuild_cache.dir
+C:/Users/elilp/Downloads/project4 (1)/build/lib/CMakeFiles/image.dir
+C:/Users/elilp/Downloads/project4 (1)/build/lib/CMakeFiles/test-image.dir
+C:/Users/elilp/Downloads/project4 (1)/build/lib/CMakeFiles/test.dir
+C:/Users/elilp/Downloads/project4 (1)/build/lib/CMakeFiles/edit_cache.dir
+C:/Users/elilp/Downloads/project4 (1)/build/lib/CMakeFiles/rebuild_cache.dir
